@@ -1,0 +1,15 @@
+sample_size: 2000
+max_upload_mb: 256
+max_columns: 512
+weights:
+  completeness: 30
+  validity: 25
+  uniqueness: 15
+  consistency: 15
+  integrity: 15
+rare_pct: 1
+max_images: 500
+blur_threshold: 80
+max_documents: 2000
+stopwords: [이, 그, 및, 것, 등, the, a, of, and, to]
+sentiment: {좋: 1, 좋다: 1, 만족: 1, 빠르: 1, 추천: 1, 저렴: 1, 불만: -1, 느리: -1, 나쁘: -1, 불량: -1, great: 1, bad: -1}

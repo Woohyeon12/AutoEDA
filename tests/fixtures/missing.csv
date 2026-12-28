@@ -1,0 +1,6 @@
+empty,constant,partial
+,동일,1
+NULL,동일,
+N/A,동일,3
+" ",동일,4
+"",동일,5

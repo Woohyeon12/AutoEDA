@@ -1,0 +1,12 @@
+.venv/
+*.py[cod]
+__pycache__/
+*.log
+.coverage*
+.*_cache/
+.hypothesis/
+outputs/
+models/
+*.sqlite*
+*.parquet
+.env*

@@ -1,0 +1,19 @@
+[browser]
+gatherUsageStats = false
+serverAddress = "127.0.0.1"
+[server]
+address = "127.0.0.1"
+port = 8521
+fileWatcherType = "none"
+maxUploadSize = 256
+headless = true
+[client]
+showErrorDetails = "none"
+toolbarMode = "minimal"
+[theme]
+base = "light"
+primaryColor = "#116B5A"
+textColor = "#182D32"
+backgroundColor = "#FAFBF9"
+secondaryBackgroundColor = "#EDF2EF"
+font = "sans serif"

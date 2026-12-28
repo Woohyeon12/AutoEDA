@@ -1,0 +1,5 @@
+order_id,customer_id,product_id,quantity
+O001,C001,P001,3
+O002,C002,P002,5
+O003,C001,P001,1
+O004,C003,P002,2
